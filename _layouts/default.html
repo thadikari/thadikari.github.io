@@ -14,6 +14,7 @@
 </head>
 <body>
   <div class="page">
+    <aside class="sidebar">
     <header class="profile">
       <img class="profile-photo" src="{{ site.logo | relative_url }}" alt="Photo of {{ site.title }}" width="300" height="374">
       <div class="profile-text">
@@ -27,6 +28,16 @@
       </nav>
     </header>
 
+    <nav class="site-nav" aria-label="Sections">
+      <ul>
+        {%- for item in site.site_nav %}
+        {%- assign external = item.url | slice: 0, 4 %}
+        <li><a href="{{ item.url }}"{% if external == 'http' %} class="is-external" target="_blank" rel="noopener"{% endif %}>{{ item.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    </aside>
+
     <main class="content">
       {{ content }}
     </main>
@@ -35,5 +46,54 @@
       <p>Hosted on GitHub Pages</p>
     </footer>
   </div>
+
+  <script>
+    // Highlight the nav link of the section being read.
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+      var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+      var list = document.querySelector('.site-nav ul');
+      var current = -1, pinned = -1, pinTimer, ticking = false;
+
+      function setCurrent(i) {
+        if (i === current) return;
+        current = i;
+        links.forEach(function (a, j) {
+          if (j === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+        });
+        // Phone bar: slide the active pill into view without moving the page.
+        var a = links[i];
+        if (a && list.scrollWidth > list.clientWidth) {
+          var left = a.offsetLeft - list.offsetLeft, right = left + a.offsetWidth;
+          if (left < list.scrollLeft || right > list.scrollLeft + list.clientWidth)
+            list.scrollTo({ left: left - 8, behavior: 'smooth' });
+        }
+      }
+
+      function update() {
+        ticking = false;
+        if (pinned >= 0) return setCurrent(pinned);
+        var line = window.innerHeight * 0.3, i = 0;
+        targets.forEach(function (t, j) { if (t && t.getBoundingClientRect().top <= line) i = j; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) i = targets.length - 1;
+        setCurrent(i);
+      }
+
+      // A clicked link stays highlighted while the page scrolls to it.
+      links.forEach(function (a, i) {
+        a.addEventListener('click', function () {
+          pinned = i; setCurrent(i);
+          clearTimeout(pinTimer);
+          pinTimer = setTimeout(function () { pinned = -1; update(); }, 1200);
+        });
+      });
+      window.addEventListener('scroll', function () {
+        if (pinned >= 0) { clearTimeout(pinTimer); pinTimer = setTimeout(function () { pinned = -1; update(); }, 150); }
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    })();
+  </script>
 </body>
 </html>

@@ -11,6 +11,13 @@ profile_links:
   - { label: Google, name: Scholar, url: "https://scholar.google.ca/citations?user=FfBcLKcAAAAJ&hl=en" }
   - { label: Projects, name: GitHub, url: "https://www.github.com/thadikari" }
 
+# Section links in the sidebar. "#id" scrolls to a section on the page;
+# a full URL (https://...) opens in a new tab and is marked with an arrow.
+site_nav:
+  - { label: About, url: "#about" }
+  - { label: Research & Publications, url: "#research" }
+  - { label: Side Projects, url: "#side-projects" }
+
 plugins:
   - jekyll-seo-tag
 

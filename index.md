@@ -12,7 +12,7 @@ Feel free to visit my <a href="https://www.linkedin.com/in/thadikari"><strong>Li
 
 I am an enthusiast of rephotography, capturing then-and-now photos. Selected items from my collection are posted <a href="https://www.instagram.com/nostalgicapture"><strong>here</strong></a>. Some of my side projects are listed at the bottom of this page, <a href="#side-projects"><strong>here</strong></a>.
 
-## Research & Publications
+## Research & Publications {#research}
 
 {% include publications.html %}
 

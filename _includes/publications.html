@@ -1,0 +1,25 @@
+<ol class="pubs">
+  {%- for pub in site.data.publications %}
+  <li class="pub">
+    <h3 class="pub-title">{{ pub.title }}</h3>
+    <div class="pub-body">
+      <p class="pub-meta">
+        {%- if pub.venue %}
+        <span class="pub-venue">{{ pub.venue.verb }} <a href="{{ pub.venue.url }}">{{ pub.venue.name }}</a></span>
+        {%- endif %}
+        {%- for link in pub.links %}
+        <a class="pub-link" href="{{ link.url | relative_url }}">{{ link.label }}</a>
+        {%- endfor %}
+      </p>
+      <div class="pub-desc">{{ pub.description | markdownify }}</div>
+    </div>
+    <div class="pub-figures">
+      {%- for img in pub.images %}
+      <a href="{{ img | relative_url }}" target="_blank" rel="noopener" title="Open full-size figure">
+        <img src="{{ img | relative_url }}" alt="Figure: {{ pub.title | escape }}" loading="lazy" decoding="async">
+      </a>
+      {%- endfor %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>

@@ -1,0 +1,32 @@
+# Side projects (apps, tools). Shown after the publications.
+#
+# Fields:
+#   name         Display name.
+#   description  One line.
+#   icon         Optional image path. Without one, a GitHub mark is shown.
+#   links        List of {label, url}.
+
+- name: Phone Camera Remote
+  description: Use a second phone as a remote shutter with live view.
+  icon: /assets/img/projects/camera-remote.png
+  links:
+    - { label: Google Play, url: "https://play.google.com/store/apps/details?id=com.randomapps.cameraremote" }
+
+- name: "Rephotography: Then and Now"
+  description: Draw guide lines on an old photo, line up today's view, share then and now.
+  icon: /assets/img/projects/then-and-now.png
+  links:
+    - { label: Google Play, url: "https://play.google.com/store/apps/details?id=com.randomapps.thenandnow" }
+
+- name: RedactPDF
+  description: Python desktop app that truly removes redacted content from PDFs.
+  icon: /assets/img/projects/redact-pdf.svg
+  links:
+    - { label: GitHub, url: "https://github.com/thadikari/pdf-redact-gui" }
+
+- name: Rent vs Delayed Buy
+  description: "Rent vs Buy Calculator (Canada): Best Month to Buy a Home"
+  icon: /assets/img/projects/rent-vs-delayed-buy.png
+  links:
+    - { label: Open calculator, url: "https://thadikari.github.io/rent-vs-delayed-buy/" }
+    - { label: GitHub, url: "https://github.com/thadikari/rent-vs-delayed-buy" }

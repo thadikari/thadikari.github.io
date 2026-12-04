@@ -1,0 +1,134 @@
+# Selected projects + publications, newest first.
+#
+# Fields:
+#   title        Title of the paper / project.
+#   venue        Optional. `verb` ("Published in" / "Presented at"), `name`, `url`.
+#   links        List of {label, url} shown after the venue.
+#   description  Markdown.
+#   images       List of image URLs (local paths or absolute URLs).
+
+- title: Exploiting Stragglers in Distributed Computing Systems with Task Grouping
+  venue: { verb: Published in, name: "TSC '24", url: "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4629386" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/10748387" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2411.03645" }
+  description: >-
+    A method is proposed for exploiting stragglers in the context of general workloads, by generalizing
+    standard replication. Evaluations on real-world datasets and clusters show up to 30% time savings.
+  images:
+    - /assets/img/adikari2024exploiting_banner.PNG
+
+- title: Common Function Reconstruction with Information Swapping Terminals (CFR)
+  venue: { verb: Presented at, name: "ISIT July '24", url: "https://2024.ieee-isit.org/home" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/10619246" }
+  description: >-
+    An achievability result and a converse are presented for the CFR problem, in which two terminals swap
+    information and both reconstruct deterministic functions of the sources that must be identical with
+    high probability.
+  images:
+    - /assets/img/adikari2024common-function.png
+
+- title: Straggler Exploitation in Distributed Computing Systems with Task Grouping
+  venue: { verb: Presented at, name: "Allerton Conf. Sep '23", url: "https://allerton.csl.illinois.edu" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/10313511" }
+    - { label: Slides, url: "/docs/straggler_allerton23.pdf" }
+  description: >-
+    A method is proposed for exploiting work done by stragglers, i.e., nodes that randomly become slow in
+    large compute clusters. The proposed method offers up to 30% time savings compared to a baseline.
+  images:
+    - /assets/img/adikari2023straggler_banner.png
+
+- title: "Bounds for the Rate Distortion Region of 'Two-Terminal Common Function Reconstruction (CFR)' Problem"
+  venue: { verb: Presented at, name: "NASIT June '23", url: "https://nasit.seas.upenn.edu" }
+  links:
+    - { label: Poster, url: "/docs/bounds_nasit23.pdf" }
+  description: >-
+    An achievability result and a converse on the rate-distortion region of the CFR problem are obtained. In
+    the CFR problem, two terminals each approximate a function output, and the two approximations must be
+    identical with high probability.
+  images:
+    - /assets/img/adikari2023bounds_banner.png
+
+- title: Two-Terminal Source Coding With Common Sum Reconstruction (CSR)
+  venue: { verb: Presented at, name: "ISIT June '22", url: "https://dblp.org/db/conf/isit/isit2022.html" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/9834771" }
+    - { label: Slides, url: "/docs/two-terminal_isit22.pdf" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2206.06973" }
+  description: >-
+    An analysis of the CSR problem is presented. In CSR, two terminals want to reconstruct the sum of two
+    correlated sources, and their reconstructions must be identical with high probability.
+  images:
+    - /assets/img/adikari2022two-terminal_banner.png
+
+- title: Compressing Gradients by Exploiting Temporal Correlation in Momentum-SGD
+  venue: { verb: Published in, name: "JSAIT '21", url: "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8700143" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/9511618" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2108.07827" }
+  description: >-
+    A predictive-coding-based approach is proposed for exploiting memory in consecutive momentum-SGD update vectors.
+    A novel predictor design is also proposed for systems with error-feedback.
+  images:
+    - /assets/img/adikari2021compressing_banner.png
+
+- title: Exploitation of Temporal Structure in Momentum-SGD for Gradient Compression
+  venue: { verb: Presented at, name: "ISTC Aug '21", url: "https://istc2021.org" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/9594251" }
+    - { label: Slides, url: "/docs/exploitation_istc21.pdf" }
+  description: >-
+    A method is proposed for exploiting the temporal structure in consecutive momentum-SGD updates for
+    systems with and without error-feedback.
+  images:
+    - /assets/img/adikari2021exploitation_banner.png
+
+- title: Asynchronous Delayed Optimization With Time-Varying Minibatches
+  venue: { verb: Published in, name: "JSAIT '21", url: "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8700143" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/9429693" }
+    - { label: Code, url: "https://github.com/thadikari/anytime_minibatch" }
+  description: >-
+    A TensorFlow implementation of SGD on a master-worker system with time-varying minibatch sizes, i.e.,
+    when workers complete different amounts of work due to straggling.
+  images:
+    - https://raw.githubusercontent.com/thadikari/anytime_minibatch/master/data/cifar10_all_plots.png
+
+- title: Decentralized Optimization with Non-Identical Sampling in Presence of Stragglers
+  venue: { verb: Presented at, name: "ICASSP May '20", url: "https://2020.ieeeicassp.org" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/9053329" }
+    - { label: Slides, url: "/docs/decentralized_icassp20.pdf" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2108.11071" }
+    - { label: Code, url: "https://github.com/thadikari/graph_optimization" }
+  description: >-
+    An analysis of decentralized consensus optimization (e.g., optimization on a graph) when workers sample
+    data from non-identical distributions and perform variable amounts of work due to stragglers (slow nodes).
+  images:
+    - https://raw.githubusercontent.com/thadikari/graph_optimization/master/data/archive10_icassp_final_results/run_fashion_mnist_linear1_distinct_PWG_perfect_amb_iclr_10_bern_08_60_10_metro.png?raw=true
+    - https://raw.githubusercontent.com/thadikari/graph_optimization/master/data/archive10_icassp_final_results/run_fashion_mnist_linear1_distinct_PWG_rand_walk_amb_iclr_10_bern_08_60_10_metro.png?raw=true
+
+- title: Efficient Learning of Neighbor Representations for Boundary Trees and Forests
+  venue: { verb: Presented at, name: "CISS Mar '19", url: "https://dblp.org/db/conf/ciss/ciss2019.html" }
+  links:
+    - { label: Paper, url: "https://ieeexplore.ieee.org/document/8693043" }
+    - { label: Slides, url: "/docs/efficient_ciss19.pdf" }
+    - { label: arXiv, url: "https://arxiv.org/abs/1810.11165" }
+    - { label: Code, url: "https://github.com/thadikari/boundary-training" }
+  description: >-
+    This project builds on the "Differentiable Boundary Trees" algorithm by
+    [Zoran et al.](https://arxiv.org/pdf/1702.08833.pdf) One possible implementation of their algorithm is
+    [_here_](https://github.com/thadikari/differentiable-boundary-trees).
+  images:
+    - https://raw.githubusercontent.com/thadikari/differentiable-boundary-trees/master/results/nn_tsne_6k.png?raw=true
+
+- title: Python/NumPy Implementation of a Few Iterative Decoders for LDPC Codes
+  links:
+    - { label: Code, url: "https://github.com/thadikari/ldpc_decoders" }
+  description: >-
+    Includes implementations of the min-sum and sum-product algorithms using sparse matrices (`scipy.sparse`),
+    maximum-likelihood (ML) and linear-programming (LP) decoders, and an ADMM decoder.
+  images:
+    - https://raw.githubusercontent.com/thadikari/decoders/master/data/plots/BSC_SPA_compare.png?raw=true

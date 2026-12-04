@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Recreated from app_icon_image() in thadikari/pdf-redact-gui (redact_pdf/icons.py). -->
+  <path d="M12 4H42L54 16V60H12Z" fill="#fff" stroke="rgb(60,64,72)" stroke-width="2.5"/>
+  <path d="M42 4V16H54" fill="rgb(220,224,230)" stroke="rgb(60,64,72)" stroke-width="2.5"/>
+  <g fill="rgb(150,155,165)">
+    <rect x="18" y="24" width="30" height="3.5" rx="1.5"/>
+    <rect x="18" y="40" width="30" height="3.5" rx="1.5"/>
+    <rect x="18" y="50" width="30" height="3.5" rx="1.5"/>
+  </g>
+  <g fill="rgb(20,20,20)">
+    <rect x="16" y="30" width="33" height="7" rx="1.5"/>
+    <rect x="16" y="45" width="20" height="4" rx="1.5"/>
+  </g>
+</svg>

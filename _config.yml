@@ -1,6 +1,22 @@
 title: Tharindu Adikari
-logo: /assets/img/photo.png
 description: Personal page.
-show_downloads: true
-google_analytics:
-theme: jekyll-theme-minimal
+tagline: PhD graduate from the University of Toronto. Researcher in Distributed Computing, Machine Learning, and Information Theory.
+author: Tharindu Adikari
+url: https://thadikari.github.io
+logo: /assets/img/photo.png
+lang: en-US
+
+profile_links:
+  - { label: Profile, name: LinkedIn, url: "https://www.linkedin.com/in/thadikari" }
+  - { label: Google, name: Scholar, url: "https://scholar.google.ca/citations?user=FfBcLKcAAAAJ&hl=en" }
+  - { label: Projects, name: GitHub, url: "https://www.github.com/thadikari" }
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
